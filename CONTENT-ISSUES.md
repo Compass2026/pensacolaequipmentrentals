@@ -31,7 +31,7 @@ During the comprehensive audit of the live WordPress website (`https://www.bnbco
 ### ISSUE #3: Kubota Skid Steer Model Specifications
 * **Website Listing**: Listed as "Kubota SVL enclosed-cab skid steer".
 * **Specific Model Number**: The legacy site did not specify whether it is an SVL75, SVL95, or SVL97.
-* **Implementation Action**: Cataloged as "Kubota SVL Series Enclosed Cab Skid Steer". Pricing kept accurate to site listing ($400/day, $1500/week, $3500/month).
+* **Implementation Action**: Cataloged as "Kubota SVL Series Enclosed Cab Skid Steer". Pricing kept accurate to site listing ($450/day, $1600/week, $3600/month).
 
 ### ISSUE #4: Stihl Tool Rate Transparency
 * **Sprayer & Chainsaw**: Listed on legacy site as "Call or Text for pricing".
