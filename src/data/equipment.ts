@@ -63,9 +63,9 @@ export const EQUIPMENT_CATALOG: EquipmentItem[] = [
     shortDescription: "Compact 2.6-ton excavator with hydraulic thumb, perfect for trenching, footing, stump removal, and tight-quarter excavation.",
     longDescription: "The 2023 Bobcat E26 Mini Excavator is built for tough digging tasks where precision and power are paramount. Featuring an open cab for maximum field visibility, hydraulic thumb for gripping debris/logs, and twin buckets (24-inch tooth bucket and smooth grading bucket), this machine makes fast work of trenching, land clearing, drainage installation, and demolition projects across Pensacola.",
     rates: {
-      daily: 375,
-      weekly: 1150,
-      monthly: 2600,
+      daily: 425,
+      weekly: 1250,
+      monthly: 2700,
     },
     attachments: [
       { name: "24\" Tooth Bucket", included: true },
@@ -127,9 +127,9 @@ export const EQUIPMENT_CATALOG: EquipmentItem[] = [
     shortDescription: "Enclosed cab track loader with AC/heat. High-horsepower skid steer engineered for heavy grading, dirt moving, and land clearing.",
     longDescription: "The 2023 Bobcat T66 Enclosed Cab Track Loader offers incredible lifting capacity, pushing power, and all-weather operator comfort with air conditioning and heating. Ideal for earthmoving, lot grading, brush clearing, and material transport across sandy Florida Panhandle soils.",
     rates: {
-      daily: 400,
-      weekly: 1500,
-      monthly: 3500,
+      daily: 450,
+      weekly: 1600,
+      monthly: 3600,
     },
     attachments: [
       { name: "Standard Smooth Dirt Bucket", included: true },
@@ -185,9 +185,9 @@ export const EQUIPMENT_CATALOG: EquipmentItem[] = [
     shortDescription: "Heavy-duty enclosed cab rubber track loader providing outstanding breakout force, pushing power, and stability.",
     longDescription: "The Kubota SVL Enclosed Cab Track Loader is legendary for its raw hydraulic pushing power and comfortable operator station. Built to conquer heavy dirt work, brush clearing, site prep, and gravel driveway installation with ease.",
     rates: {
-      daily: 400,
-      weekly: 1500,
-      monthly: 3500,
+      daily: 450,
+      weekly: 1600,
+      monthly: 3600,
     },
     attachments: [
       { name: "Standard Dirt Bucket", included: true },
