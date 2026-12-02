@@ -2,16 +2,16 @@ import { Metadata } from "next";
 import Image from "next/image";
 import { BUSINESS_INFO } from "@/data/business";
 import { QuoteSection } from "@/components/QuoteSection";
-import { FaqAccordion } from "@/components/FaqAccordion";
+import { FaqAccordion, type FaqItem } from "@/components/FaqAccordion";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { Phone, ArrowRight, TreePine, Tractor, Shovel, Ruler, ClipboardCheck, Users, Truck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Land Clearing Services in Pensacola, FL",
+  title: "Land Clearing in Pensacola, FL",
   alternates: { canonical: "/land-clearing/" },
-  description: "Need lot clearing, brush removal, or stump excavation in Pensacola, Gulf Breeze, Milton, or Navarre? Hire our local father-and-son land clearing team for free estimates.",
+  description: "Land clearing in Pensacola, FL: brush removal, lot and site prep, stump excavation and rough grading by a local father-and-son crew. Free on-site estimates.",
 };
 
 const SERVICES = [
@@ -43,6 +43,47 @@ const PROMISES = [
   { icon: Truck, title: "Our own equipment", text: "No subcontracting — we bring our own excavators and track loaders." },
 ];
 
+const LAND_CLEARING_FAQS: FaqItem[] = [
+  {
+    question: "What land clearing services do you offer in Pensacola?",
+    answer: "We handle brush and vegetation removal, lot and site preparation, stump and root excavation, and yard leveling and rough grading. That covers everything from reclaiming an overgrown property line to getting a residential lot, driveway, shed pad or commercial site ready to build.",
+  },
+  {
+    question: "Do you clear land outside Pensacola?",
+    answer: "Yes. Our crew clears land across Pensacola, Gulf Breeze, Milton, Navarre and the surrounding Florida Panhandle areas.",
+  },
+  {
+    question: "How do I get a land clearing estimate?",
+    answer: `Call or text ${BUSINESS_INFO.phone}, or use the estimate form on this page. Tell us about your acreage, tree density and location. Estimates are free: we walk the property with you and quote the job up front.`,
+  },
+  {
+    question: "Who does the clearing work?",
+    answer: "Pensacola Equipment Rentals is family-owned. The same father-and-son team that maintains our rental fleet runs your land clearing job.",
+  },
+  {
+    question: "Do you use subcontractors?",
+    answer: "No. We bring our own excavators and track loaders, the same well-kept machines we rent out every day. Our Bobcat excavators with hydraulic thumbs pull large stumps, heavy roots and buried debris.",
+  },
+  {
+    question: "How big a job can you take on?",
+    answer: "From a single overgrown backyard to multi-acre lots. Tell us the acreage and what is growing on it, and we will quote the job after walking the property.",
+  },
+  {
+    question: "Can I rent the equipment and clear the land myself?",
+    answer: "Yes. We rent to both contractors and homeowners, including mini excavators, skid steers and dump trailers. Browse the rental fleet on our equipment page, or call and we will help you pick the right machine.",
+  },
+];
+
+const FAQ_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: LAND_CLEARING_FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.question,
+    acceptedAnswer: { "@type": "Answer", text: f.answer },
+  })),
+};
+
 export default function LandClearingPage() {
   return (
     <>
@@ -53,7 +94,7 @@ export default function LandClearingPage() {
             Professional land clearing in <span className="text-sun">Pensacola.</span>
           </>
         }
-        description="Don't want to operate heavy machinery yourself? Hire our father-and-son crew to handle brush removal, tree clearing, stump digging and lot prep."
+        description="Land clearing in Pensacola without running the machines yourself: our father-and-son crew handles brush removal, tree clearing, stump digging and lot prep, with free on-site estimates."
         breadcrumbs={[{ name: "Home", href: "/" }, { name: "Land Clearing" }]}
         image={{
           src: "/images/equipment/bobcat-e26-mini-excavator.png",
@@ -163,8 +204,14 @@ export default function LandClearingPage() {
       />
 
       <FaqAccordion
-        title="Frequently asked questions"
-        subtitle="Common questions about our land clearing, rentals and delivery."
+        faqs={LAND_CLEARING_FAQS}
+        title="Land clearing questions"
+        subtitle="What Pensacola property owners ask before we clear a lot."
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }}
       />
     </>
   );
